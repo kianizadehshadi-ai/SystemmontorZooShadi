@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <title>Systementor Zoo</title>
+</head>
+
+<body>
+    <h1 class="header-h1">Välkommen till vårt zoo</h1>
+
+    <div class="image-container">
+        <img src="/images/dogLogo.png" alt="Dog">
+        <img src="/images/cat.png" alt="Cat">
+        <img src="/images/chicken.png" alt="Chicken">
+        <img src="/images/parrot.png" alt="Parrot">
+    </div>
+
+    <h2 class="header-h2">Att göra</h2>
+    TEXT
+
+    <h1 class="header-h2">Prenumerera på vårt nyhetsbrev</h1>
+
+    <form class="name-form" action="https://http-echo-server.azurewebsites.net" method="post">
+        <div class="row">
+            <div class="field">
+                <label for="firstName">Förnamn</label>
+                <input id="firstName" name="firstName" type="text" placeholder="Sven" 
+                       pattern="[A-Za-zÅÄÖåäö'\-\s]+" required>
+            </div>
+            <div class="field">
+                <label for="lastName">Efternamn</label>
+                <input id="lastName" name="lastName" type="text" placeholder="Svensson" 
+                       pattern="[A-Za-zÅÄÖåäö'\-\s]+" required>
+            </div>
+        </div>
+        <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@example.com" required>
+        </div>
+        <div class="field">
+            <label for="age">Ålder</label>
+            <input id="age" name="age" type="number" placeholder="18" min="0" max="150" required>
+        </div>
+        <div class="actions">
+            <button type="submit">Prenumerera</button>
+        </div>
+    </form>
+
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Namn</th>
+                <th>Art</th>
+                <th>Vikt</th>
+                <th>Wikipedia</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Vovvo</td>
+                <td><img src="/images/dogLogo.png" alt="Dog"></td>
+                <td>20 kg</td>
+                <td><a href="https://sv.wikipedia.org/wiki/Golden_retriever" target="_blank">Wikipedia</a></td>
+            </tr>
+            <tr>
+                <td>Findus</td>
+                <td><img src="/images/cat.png" alt="Cat"></td>
+                <td>7 kg</td>
+                <td><a href="https://sv.wikipedia.org/wiki/Katt" target="_blank">Wikipedia</a></td>
+            </tr>
+            <tr>
+                <td>Hönis</td>
+                <td><img src="/images/chicken.png" alt="Chicken"></td>
+                <td>2 kg</td>
+                <td><a href="https://sv.wikipedia.org/wiki/Höna" target="_blank">Wikipedia</a></td>
+            </tr>
+            <tr>
+                <td>Gojjan</td>
+                <td><img src="/images/parrot.png" alt="Parrot"></td>
+                <td>1 kg</td>
+                <td><a href="https://sv.wikipedia.org/wiki/Pappegoja" target="_blank">Wikipedia</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    
+</body>
+
+</html>
